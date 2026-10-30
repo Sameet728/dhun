@@ -1,0 +1,30 @@
+# ── Android / Gradle ────────────────────────────────────────────────
+.gradle/
+**/build/
+local.properties
+*.hprof
+captures/
+.cxx/
+
+# ── Node / site ─────────────────────────────────────────────────────
+node_modules/
+dhun-site/dist/
+*.tsbuildinfo
+.vite/
+
+# ── Scratch: device captures and one-off screenshots ────────────────
+/*.png
+/*.jpg
+/*.zip
+/*.xml
+__pycache__/
+android/*.png
+android/*.xml
+_site-shoot/shots/
+
+# ── Editors / OS ────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
